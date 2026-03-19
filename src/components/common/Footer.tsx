@@ -20,7 +20,6 @@ const Footer: React.FC = () => {
           <div>
             <Link to="/" className="flex items-center gap-3 mb-6">
               <img src="/buildora.png" alt="Buildora" className="h-10 w-auto brightness-0 invert" />
-              <span className="font-fraunces text-2xl font-bold">Buildora</span>
             </Link>
             <p className="font-manrope font-extralight text-[#9ca3af] text-sm leading-relaxed mb-6">
               AI-powered luxury real estate platform connecting you with your dream home through intelligent matching and personalized recommendations.

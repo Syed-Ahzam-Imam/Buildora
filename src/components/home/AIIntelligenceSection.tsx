@@ -5,10 +5,10 @@ const AIIntelligenceSection: React.FC = () => {
     <section className="bg-[#F0F9FF] py-24">
       <div className="max-w-[1280px] mx-auto px-8">
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <div className="font-space-mono text-sm text-[#1E40AF] uppercase tracking-widest mb-4">Why Choose AI?</div>
-          <h2 className="font-fraunces text-5xl text-[#111827] mb-6">AI-Powered Property Intelligence</h2>
-          <p className="font-manrope font-light text-lg text-[#4b5563] max-w-[740px] mx-auto">
+        <div className="text-center mb-12 md:mb-16">
+          <div className="font-space-mono text-xs md:text-sm text-[#1E40AF] uppercase tracking-widest mb-4">Why Choose AI?</div>
+          <h2 className="font-fraunces text-3xl md:text-5xl text-[#111827] mb-6">AI-Powered Property Intelligence</h2>
+          <p className="font-manrope font-light text-base md:text-lg text-[#4b5563] max-w-[740px] mx-auto">
             We leverage advanced algorithms to give you a competitive edge in the market, turning data
             into your dream home.
           </p>
@@ -21,8 +21,8 @@ const AIIntelligenceSection: React.FC = () => {
             <div className="w-14 h-14 bg-[rgba(30, 64, 175, 0.1)] rounded-xl flex items-center justify-center mb-6">
               <span className="font-material-icons text-3xl text-[#1E40AF]">query_stats</span>
             </div>
-            <h3 className="font-syne font-bold text-2xl text-[#111827] mb-4">Live Market Scraping</h3>
-            <p className="font-manrope text-base text-[#6b7280] leading-relaxed">
+            <h3 className="font-syne font-bold text-xl md:text-2xl text-[#111827] mb-3 md:mb-4">Live Market Scraping</h3>
+            <p className="font-manrope text-sm md:text-base text-[#6b7280] leading-relaxed">
               Real-time data feeds from every major listing source, aggregating hidden gems before
               they hit the mainstream market.
             </p>
@@ -33,8 +33,8 @@ const AIIntelligenceSection: React.FC = () => {
             <div className="w-14 h-14 bg-[rgba(30, 64, 175, 0.1)] rounded-xl flex items-center justify-center mb-6">
               <span className="font-material-icons text-3xl text-[#1E40AF]">psychology</span>
             </div>
-            <h3 className="font-syne font-bold text-2xl text-[#111827] mb-4">Expert AI Insights</h3>
-            <p className="font-manrope text-base text-[#6b7280] leading-relaxed">
+            <h3 className="font-syne font-bold text-xl md:text-2xl text-[#111827] mb-3 md:mb-4">Expert AI Insights</h3>
+            <p className="font-manrope text-sm md:text-base text-[#6b7280] leading-relaxed">
               Predictive analytics on value appreciation and investment potential, tailored to your
               financial goals.
             </p>
@@ -45,8 +45,8 @@ const AIIntelligenceSection: React.FC = () => {
             <div className="w-14 h-14 bg-[rgba(30, 64, 175, 0.1)] rounded-xl flex items-center justify-center mb-6">
               <span className="font-material-icons text-3xl text-[#1E40AF]">location_city</span>
             </div>
-            <h3 className="font-syne font-bold text-2xl text-[#111827] mb-4">Best Area Suggestions</h3>
-            <p className="font-manrope text-base text-[#6b7280] leading-relaxed">
+            <h3 className="font-syne font-bold text-xl md:text-2xl text-[#111827] mb-3 md:mb-4">Best Area Suggestions</h3>
+            <p className="font-manrope text-sm md:text-base text-[#6b7280] leading-relaxed">
               Neighborhood matching based on your lifestyle habits, commute preferences, and
               local amenities.
             </p>

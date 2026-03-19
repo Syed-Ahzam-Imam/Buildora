@@ -69,20 +69,20 @@ const FAQPage: React.FC = () => {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="bg-white py-24 border-b border-[#F1F5F9]">
+      <section className="bg-[#1E40AF]  py-24 border-b border-[#F1F5F9]">
         <div className="max-w-[1280px] mx-auto px-8 text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#F0F9FF] rounded-full text-[#1E40AF] font-manrope font-bold text-xs uppercase tracking-widest mb-6">
             Help Center
           </div>
-          <h1 className="font-fraunces text-6xl text-[#0F172A] mb-8">How can we help?</h1>
+          <h1 className="font-fraunces text-6xl text-white mb-8">How can we help?</h1>
           
           {/* Hero Search */}
           <div className="max-w-2xl mx-auto relative">
-            <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-6 h-6 text-[#1E40AF] opacity-50" />
+            <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-6 h-6 text-black opacity-50" />
             <input 
               type="text" 
               placeholder="Search for answers (e.g., 'buying process', 'scheduling tours')..."
-              className="w-full bg-[#F1F5F9] border-0 rounded-[20px] pl-16 pr-8 py-5 font-manrope font-extralight text-lg shadow-sm focus:ring-4 focus:ring-[#1E40AF]/10 transition-all outline-none"
+              className="w-full bg-[#F1F5F9] border-0 rounded-[20px] pl-16 pr-8 py-5 font-manrope font-extralight text-lg shadow-sm focus:ring-4 focus:ring-[#1E40AF]/10 transition-all outline-none text-black"
             />
           </div>
         </div>
@@ -182,9 +182,9 @@ const FAQPage: React.FC = () => {
       </section>
 
       {/* Support CTA */}
-      <section className="py-24 bg-white">
-        <div className="max-w-[1280px] mx-auto px-8">
-          <div className="bg-[#1E40AF] rounded-[40px] p-12 md:p-20 text-center relative overflow-hidden group">
+      <section className="py-12 bg-white">
+        <div className="max-w-[1280px] mx-auto px-4">
+          <div className="bg-[#1E40AF] rounded-[40px] p-8 md:p-12 text-center relative overflow-hidden group">
             <HelpCircle className="w-24 h-24 text-white/10 absolute -top-4 -left-4 rotate-12 group-hover:scale-110 transition-transform duration-700" />
             
             <div className="relative z-10 max-w-3xl mx-auto">
@@ -195,13 +195,13 @@ const FAQPage: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <a 
                   href="/contact" 
-                  className="bg-white text-[#1E40AF] font-manrope font-bold text-lg px-10 py-5 rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all inline-block"
+                  className="bg-white text-[#1E40AF] font-manrope font-bold text-lg px-6 py-3 rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all inline-block"
                 >
                   Contact Support
                 </a>
                 <a 
                   href="mailto:hello@buildora.com" 
-                  className="border-2 border-white/30 text-white font-manrope font-bold text-lg px-10 py-5 rounded-2xl hover:bg-white/10 transition-all inline-block"
+                  className="border-2 border-white/30 text-white font-manrope font-bold text-lg px-6 py-3 rounded-2xl hover:bg-white/10 transition-all inline-block"
                 >
                   Email Us
                 </a>

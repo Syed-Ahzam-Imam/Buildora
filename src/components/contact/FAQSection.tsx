@@ -22,7 +22,7 @@ const FAQSection: React.FC = () => {
     },
     {
       id: 3,
-      question: "Can I list my property exclusively with BuildEstate?",
+      question: "Can I list my property exclusively with Buildora?",
       answer: "Yes, we offer exclusive listing agreements with premium marketing benefits including professional photography, virtual tours, AI-powered listing optimization, and dedicated property consultant support throughout the selling process."
     },
     {
@@ -37,21 +37,21 @@ const FAQSection: React.FC = () => {
   };
 
   return (
-    <section className="bg-white py-24">
-      <div className="max-w-[1280px] mx-auto px-8">
+    <section className="bg-white py-12 md:py-24">
+      <div className="max-w-[1280px] mx-auto px-6 md:px-8">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 md:mb-16">
           <div className="flex justify-center mb-3">
-            <span className="font-space-mono text-xs text-[#1E40AF] uppercase tracking-widest">
+            <span className="font-space-mono text-[10px] md:text-xs text-[#1E40AF] uppercase tracking-widest">
               Help Center
             </span>
           </div>
-          <h2 className="font-syne font-bold text-4xl text-[#221410] mb-4">
+          <h2 className="font-syne font-bold text-2xl md:text-4xl text-[#221410] mb-4 leading-tight">
             Common Questions
           </h2>
-          <p className="font-manrope text-lg text-[#4B5563] leading-relaxed max-w-[640px] mx-auto">
+          <p className="font-manrope text-sm md:text-lg text-[#4B5563] leading-relaxed max-w-[640px] mx-auto">
             Find quick answers to your most pressing questions about buying, selling, and
-            partnering with BuildEstate.
+            partnering with Buildora.
           </p>
         </div>
 
@@ -65,22 +65,22 @@ const FAQSection: React.FC = () => {
               {/* Question */}
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full flex items-center gap-4 p-6 text-left hover:bg-[#F2EFE9] transition-colors"
+                className="w-full flex items-center gap-3 md:gap-4 p-4 md:p-6 text-left hover:bg-[#F2EFE9] transition-colors"
               >
                 {/* Number Badge */}
-                <div className="w-8 h-8 bg-[#F9F7F2] border border-[#E6E0DA] rounded-full flex items-center justify-center flex-shrink-0">
-                  <span className="font-syne font-bold text-sm text-[#1E40AF]">
+                <div className="w-8 h-8 md:w-10 md:h-10 bg-[#F9F7F2] border border-[#E6E0DA] rounded-full flex items-center justify-center flex-shrink-0">
+                  <span className="font-syne font-bold text-xs md:text-sm text-[#1E40AF]">
                     {String(faq.id).padStart(2, '0')}
                   </span>
                 </div>
 
                 {/* Question Text */}
-                <h3 className="flex-1 font-syne font-bold text-lg text-[#221410]">
+                <h3 className="flex-1 font-syne font-bold text-base md:text-lg text-[#221410] leading-tight pr-2">
                   {faq.question}
                 </h3>
 
                 {/* Expand/Collapse Icon */}
-                <span className={`material-icons text-[#1E40AF] transition-transform ${
+                <span className={`material-icons text-[#1E40AF] transition-transform text-lg md:text-xl ${
                   openIndex === index ? 'rotate-180' : ''
                 }`}>
                   expand_more
@@ -89,8 +89,8 @@ const FAQSection: React.FC = () => {
 
               {/* Answer */}
               {openIndex === index && (
-                <div className="px-6 pb-6 pl-[72px]">
-                  <p className="font-manrope font-extralight text-sm text-[#4B5563] leading-relaxed">
+                <div className="px-4 pb-4 md:px-6 md:pb-6 md:pl-[72px] pl-[58px]">
+                  <p className="font-manrope font-extralight text-xs md:text-sm text-[#4B5563] leading-relaxed">
                     {faq.answer}
                   </p>
                 </div>

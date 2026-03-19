@@ -5,14 +5,14 @@ import heritageImage from '../../images/Heritage section.jpg';
 const AboutHeritageSection: React.FC = () => {
   return (
     <section className="bg-white py-24">
-      <div className="max-w-[1280px] mx-auto px-8">
+      <div className="max-w-[1280px] mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           {/* Left - Image with Border */}
           <div className="relative">
             {/* Inner border box */}
             <div className="border-2 border-[rgba(30,64,175,0.2)] rounded-xl p-4">
               {/* Image container with overlay */}
-              <div className="relative h-[735px] bg-[rgba(242,239,233,0.3)] border border-[rgba(230,224,218,0.5)] rounded-lg overflow-hidden">
+              <div className="relative h-[300px] sm:h-[735px] bg-[rgba(242,239,233,0.3)] border border-[rgba(230,224,218,0.5)] rounded-lg overflow-hidden">
                 <div className="absolute inset-4">
                   <div className="relative h-full w-full overflow-hidden">
                     <img 
