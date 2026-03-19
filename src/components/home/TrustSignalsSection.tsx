@@ -7,8 +7,8 @@ const TrustSignalsSection: React.FC = () => {
       <div className="max-w-[1280px] mx-auto px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <h2 className="font-fraunces text-5xl text-[#111827] mb-6">Redefining Real Estate</h2>
-          <div className="w-24 h-1 bg-[#1E40AF] mx-auto" />
+          <h2 className="font-fraunces text-3xl md:text-5xl text-[#111827] mb-6">Redefining Real Estate</h2>
+          <div className="w-16 md:w-24 h-1 bg-[#1E40AF] mx-auto" />
         </div>
 
         {/* Content Grid */}
@@ -27,15 +27,15 @@ const TrustSignalsSection: React.FC = () => {
           {/* Right - Features */}
           <div className="space-y-12">
             {/* Feature 1 */}
-            <div className="flex gap-4">
+            <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-4">
               <div className="flex-shrink-0">
                 <div className="w-12 h-12 bg-white rounded-lg shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1)] flex items-center justify-center">
-                  <span className="font-material-icons text-2xl text-[#1E40AF]">verified_user</span>
+                  <span className="font-material-icons text-xl md:text-2xl text-[#1E40AF]">verified_user</span>
                 </div>
               </div>
               <div>
-                <h4 className="font-syne font-bold text-xl text-[#111827] mb-2">Verified Listings Only</h4>
-                <p className="font-manrope text-base text-[#4b5563] leading-relaxed">
+                <h4 className="font-syne font-bold text-lg md:text-xl text-[#111827] mb-2">Verified Listings Only</h4>
+                <p className="font-manrope text-sm md:text-base text-[#4b5563] leading-relaxed">
                   Every property on our platform is physically verified by our team to
                   ensure what you see is what you get.
                 </p>
@@ -43,15 +43,15 @@ const TrustSignalsSection: React.FC = () => {
             </div>
 
             {/* Feature 2 */}
-            <div className="flex gap-4">
+            <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-4">
               <div className="flex-shrink-0">
                 <div className="w-12 h-12 bg-white rounded-lg shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1)] flex items-center justify-center">
-                  <span className="font-material-icons text-2xl text-[#1E40AF]">support_agent</span>
+                  <span className="font-material-icons text-xl md:text-2xl text-[#1E40AF]">support_agent</span>
                 </div>
               </div>
               <div>
-                <h4 className="font-syne font-bold text-xl text-[#111827] mb-2">24/7 Concierge Support</h4>
-                <p className="font-manrope text-base text-[#4b5563] leading-relaxed">
+                <h4 className="font-syne font-bold text-lg md:text-xl text-[#111827] mb-2">24/7 Concierge Support</h4>
+                <p className="font-manrope text-sm md:text-base text-[#4b5563] leading-relaxed">
                   Our dedicated team is always available to answer questions,
                   schedule viewings, and provide expert advice.
                 </p>
@@ -59,15 +59,15 @@ const TrustSignalsSection: React.FC = () => {
             </div>
 
             {/* Feature 3 */}
-            <div className="flex gap-4">
+            <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-4">
               <div className="flex-shrink-0">
                 <div className="w-12 h-12 bg-white rounded-lg shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1)] flex items-center justify-center">
-                  <span className="font-material-icons text-2xl text-[#1E40AF]">savings</span>
+                  <span className="font-material-icons text-xl md:text-2xl text-[#1E40AF]">savings</span>
                 </div>
               </div>
               <div>
-                <h4 className="font-syne font-bold text-xl text-[#111827] mb-2">Transparent Pricing</h4>
-                <p className="font-manrope text-base text-[#4b5563] leading-relaxed">
+                <h4 className="font-syne font-bold text-lg md:text-xl text-[#111827] mb-2">Transparent Pricing</h4>
+                <p className="font-manrope text-sm md:text-base text-[#4b5563] leading-relaxed">
                   No hidden fees. We provide clear, upfront cost breakdowns so you
                   can budget with confidence.
                 </p>

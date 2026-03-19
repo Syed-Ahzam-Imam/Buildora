@@ -15,22 +15,22 @@ const PropertyBreadcrumb: React.FC<PropertyBreadcrumbProps> = ({
   return (
     <div className="bg-white border-b border-[#E6E0DA]">
       <div className="max-w-[1280px] mx-auto px-8 py-6">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           {/* Back Button */}
           <button 
             onClick={() => navigate(-1)}
-            className="flex items-center gap-2 text-[#64748B] hover:text-[#1E40AF] transition-colors group"
+            className="flex items-center gap-2 text-[#64748B] hover:text-[#1E40AF] transition-colors group w-fit"
           >
             <span className="material-icons text-base">
               arrow_back
             </span>
-            <span className="font-manrope font-extralight text-sm">
+            <span className="font-manrope font-extralight text-xs md:text-sm">
               Back to Properties
             </span>
           </button>
 
           {/* Breadcrumb Trail */}
-          <nav className="flex items-center gap-2 text-xs tracking-wider uppercase opacity-80">
+          <nav className="flex items-center gap-2 text-[10px] md:text-xs tracking-wider uppercase opacity-80 overflow-x-auto pb-1 scrollbar-hide whitespace-nowrap">
             <Link to="/" className="font-manrope font-extralight text-[#64748B] hover:text-[#1E40AF] transition-colors">
               Home
             </Link>
@@ -43,10 +43,10 @@ const PropertyBreadcrumb: React.FC<PropertyBreadcrumbProps> = ({
             <span className="font-manrope text-[#CBD5E1]">
               /
             </span>
-            <span className="font-manrope font-extralight text-[#64748B]">
+            <span className="font-manrope font-extralight text-[#64748B] hidden xs:inline">
               {city}
             </span>
-            <span className="font-manrope text-[#CBD5E1]">
+            <span className="font-manrope text-[#CBD5E1] hidden xs:inline">
               /
             </span>
             <span className="font-manrope font-extralight text-[#1E3A8A]">
